@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/LuizZak/MiniLexer.git",
       "state" : {
-        "revision" : "c614d432f1ef6873761d99141d4363a6d9b08d43",
-        "version" : "0.11.0"
+        "revision" : "9908c92c87248485b475ed4ad0acf3b8becd9f08",
+        "version" : "0.12.0"
       }
     },
     {
